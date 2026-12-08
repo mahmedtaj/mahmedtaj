@@ -1,20 +1,25 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./art/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./art/banner-light.svg">
-  <img alt="Ahmed — cybersecurity student focused on offensive security and networking" src="./art/banner-light.svg" width="100%">
+  <img alt="Ahmed — cybersecurity student focused on Red Team and networking" src="./art/banner-light.svg" width="100%">
 </picture>
 
 <h1 align="center">Hey there, I'm Ahmed 👋</h1>
 <h3 align="center">Cybersecurity Student · Offensive Security &amp; Networking</h3>
 
 <p align="center">
-  Exploring cybersecurity and building practical tools to learn more about network reconnaissance.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=28B8C8&center=true&vCenter=true&width=700&lines=Exploring+cybersecurity+and+networking;Interested+in+Red+Team+and+offensive+security;Building+practical+network+reconnaissance+tools" alt="Typing animation: exploring cybersecurity, Red Team, and network reconnaissance">
+</p>
+
+<p align="center">
+  I’m exploring cybersecurity, with a particular interest in Red Team operations, offensive security, and networking.
 </p>
 
 ## 🔭 Current focus
 
 - Developing **ReconX**, a C++20 network reconnaissance framework
-- Learning through hands-on work in offensive security and networking
+- Exploring Red Team concepts and offensive security through authorized, hands-on learning
+- Strengthening my networking and reconnaissance skills
 
 ## 🛠️ Tech stack
 
