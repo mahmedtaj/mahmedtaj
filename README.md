@@ -1,20 +1,20 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./art/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./art/banner-light.svg">
-  <img alt="Ahmed — cybersecurity student and Red Team learner" src="./art/banner-light.svg" width="100%">
+  <img alt="Muhammad Ahmed — cybersecurity, Red Team, and networking" src="./art/banner-dark.svg" width="100%">
 </picture>
 
 <div align="center">
 
 # Hey there, I'm Ahmed 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=28B8C8&center=true&vCenter=true&width=700&lines=Cybersecurity+Student;Interested+in+Red+Team+and+Offensive+Security;Learning+and+Building+Network+Reconnaissance+Tools" alt="Cybersecurity student interested in Red Team, offensive security, and network reconnaissance">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=EF233C&center=true&vCenter=true&width=700&lines=Cybersecurity+Student;Interested+in+Red+Team+and+Offensive+Security;Learning+and+Building+Network+Reconnaissance+Tools" alt="Cybersecurity student interested in Red Team, offensive security, and network reconnaissance">
 
 <h3>Cybersecurity Student · Offensive Security &amp; Networking</h3>
 
 <p>
-  <a href="https://github.com/mahmedtaj?tab=followers"><img src="https://img.shields.io/github/followers/mahmedtaj?style=for-the-badge&logo=github&label=FOLLOWERS&color=0E7490&labelColor=10212B" alt="GitHub followers"></a>
-  <img src="https://komarev.com/ghpvc/?username=mahmedtaj&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views">
+  <a href="https://github.com/mahmedtaj?tab=followers"><img src="https://img.shields.io/github/followers/mahmedtaj?style=for-the-badge&logo=github&label=FOLLOWERS&color=991B1B&labelColor=111111" alt="GitHub followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=mahmedtaj&style=for-the-badge&color=DC2626&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
 </div>
@@ -44,7 +44,7 @@ A modular command-line framework for authorized network reconnaissance, written 
 ## 📈 GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mahmedtaj&theme=transparent&hide_border=true&ring=0891B2&fire=06B6D4&currStreakLabel=0891B2" alt="GitHub contribution streak and activity">
+  <img src="https://streak-stats.demolab.com?user=mahmedtaj&theme=transparent&hide_border=true&ring=DC2626&fire=EF233C&currStreakLabel=DC2626" alt="GitHub contribution streak and activity">
 </p>
 
 <p align="center">
