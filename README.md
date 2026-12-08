@@ -4,12 +4,15 @@
   <img alt="Ahmed — cybersecurity student focused on Red Team and networking" src="./art/banner-light.svg" width="100%">
 </picture>
 
-<h1 align="center">Hey there, I'm Ahmed 👋</h1>
-<h3 align="center">Cybersecurity Student · Offensive Security &amp; Networking</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=28B8C8&center=true&vCenter=true&width=700&lines=Exploring+cybersecurity+and+networking;Interested+in+Red+Team+and+offensive+security;Building+practical+network+reconnaissance+tools" alt="Typing animation: exploring cybersecurity, Red Team, and network reconnaissance">
-</p>
+# Hey there, I'm Ahmed 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=28B8C8&center=true&vCenter=true&width=700&lines=Cybersecurity+Student;Interested+in+Red+Team+and+Offensive+Security;Learning+and+Building+Network+Reconnaissance+Tools" alt="Cybersecurity student interested in Red Team, offensive security, and network reconnaissance">
+
+<h3>Cybersecurity Student · Offensive Security &amp; Networking</h3>
+
+</div>
 
 <p align="center">
   I’m exploring cybersecurity, with a particular interest in Red Team operations, offensive security, and networking.
