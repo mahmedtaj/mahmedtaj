@@ -19,9 +19,16 @@
 
 </div>
 
-<p align="center">
-  I’m exploring cybersecurity, with a particular interest in Red Team operations, offensive security, and networking.
-</p>
+### 👨‍💻 About Me
+
+- 🎓 BS Cyber Security student exploring the world of cybersecurity
+- 🧪 Learning Offensive Security and ethical hacking in authorized environments
+- 💻 Building cybersecurity projects, with a special interest in Red Teaming
+- 🚩 Practicing Capture The Flag (CTF) challenges to sharpen problem-solving and technical skills
+- 🌐 Exploring networking, system security, and penetration testing
+- 🎯 Passionate about understanding how systems work, identifying weaknesses, and learning how to secure them
+
+<p align="center"><strong>Always learning. Always exploring. Always improving.</strong></p>
 
 ## 🔭 Current focus
 
